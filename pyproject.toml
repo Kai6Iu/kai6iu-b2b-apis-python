@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kai6iu-b2b-apis"
+version = "1.0.0"
+description = "Zero-dependency Python SDK for 20 live RapidAPI B2B Micro-APIs (US SEC EDGAR XBRL, Crypto Arbitrage, URL-to-Markdown, LLM PII Redactor, Email MX/DMARC, Domain RDAP, Weather/AQI/Quakes, Remote Jobs, SEO, OSV CVE, Barcode/FDA, Scholar/ISBN & more)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kai6Iu" }]
+keywords = ["rapidapi", "sec-edgar", "url-to-markdown", "pii-redaction", "crypto-arbitrage", "email-validation", "whois-rdap", "seo-audit", "weather-api", "remote-jobs"]
+
+[project.urls]
+Homepage = "https://kai6iu-api-directory.pages.dev/"
+Repository = "https://github.com/Kai6Iu/kai6iu-b2b-apis-python"
